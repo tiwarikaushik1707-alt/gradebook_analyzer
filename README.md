@@ -5,7 +5,7 @@ This mini-project reads student data (manual input or CSV), calculates statistic
 
 ---
 
-## 📌 Features
+## Features
 
 - Manual entry of student names and marks  
 - Import from CSV file  
@@ -17,4 +17,4 @@ This mini-project reads student data (manual input or CSV), calculates statistic
 
 ---
 
-## 🗂 Project Structure
+## Project Structure
